@@ -81,11 +81,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const BASEMAP_TILES = {
-    voyager: 'https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png',
+    voyager: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
     osm: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
     satellite: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-    light: 'https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-    dark: 'https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png'
+    light: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    dark: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}'
   };
 
   // ─── State Management ───────────────────────────────────────────────────────

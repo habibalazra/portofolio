@@ -8,10 +8,10 @@ if (document.getElementById('map-citarum')) {
         'carto-tiles': {
           'type': 'raster',
           'tiles': [
-            'https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png'
+            'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}'
           ],
           'tileSize': 256,
-          'attribution': '&copy; CARTO'
+          'attribution': '&copy; Esri'
         }
       },
       'layers': [
@@ -87,10 +87,7 @@ if (document.getElementById('map-citarum')) {
       map.addImage('pattern-sawah', createSawahPatternCanvas());
       map.addImage('pattern-semak', createSemakPatternCanvas());
 
-      let response = await fetch('./assets/images/areakerja.json');
-      if (!response.ok) {
-        response = await fetch('./assets/geojson/areakerja.json');
-      }
+      let response = await fetch('./assets/geojson/webgis/areakerja.json');
       const data = await response.json();
 
       map.addSource('citarum-preview-source', {
